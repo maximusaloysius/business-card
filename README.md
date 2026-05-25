@@ -5,15 +5,26 @@ npm install
 npm start
 ```
 
-Head over to https://vitejs.dev/ to learn more about configuring vite
-## About Scrimba
+💼 Business Card UI Project
 
-At Scrimba our goal is to create the best possible coding school at the cost of a gym membership! 💜
-If we succeed with this, it will give anyone who wants to become a software developer a realistic shot at succeeding, regardless of where they live and the size of their wallets 🎉
-The Fullstack Developer Path aims to teach you everything you need to become a Junior Developer, or you could take a deep-dive with one of our advanced courses 🚀
+A clean and modern digital business card UI built using HTML and CSS.
 
-- [Our courses](https://scrimba.com/courses)
-- [The Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack)
-- [Become a Scrimba Pro member](https://scrimba.com/pricing)
+This project showcases a professional profile card with a minimalist layout, profile image, role description, and location details.
 
-Happy Coding!
+Perfect for practicing:
+  CSS Flexbox
+  Card layouts
+  Responsive UI design
+  Modern frontend styling
+
+✨ Features
+  Clean and professional design
+  Responsive card layout
+  Profile image section
+  Typography-focused UI
+  Simple and beginner-friendly code structure
+  Easy to customize for portfolios or team pages
+
+🛠️ Technologies Used
+  HTML5
+  CSS3
